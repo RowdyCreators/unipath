@@ -1,107 +1,60 @@
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="UniPath helps international students explore higher education in the United States.">
-  <title>UniPath | Study in the USA</title>
-
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Explore your possibilities in the United States. UniPath helps international students discover universities and build a shortlist.">
+  <meta name="theme-color" content="#002868">
+  <title>UniPath | Your future. Without borders.</title>
+  <link rel="icon" href="/img/unipath-eagle.png" type="image/png">
   <link rel="stylesheet" href="/css/style.css">
   <script type="module" src="/src/index.js"></script>
+  <script type="module" src="/src/landing.js"></script>
 </head>
-
 <body>
-
- 
-  <div class="announcement">
-    Your journey to studying in the United States starts here.
-  </div>
-
-  <!-- Navigation -->
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="announcement">Made for International students. Built by International students.</div>
   <header class="header">
-    <nav class="navbar" aria-label="Main navigation">
-
-      <a href="#home" class="logo">Uni<span>Path</span></a>
-
-      <div class="nav-links">
-        <a href="#home">Home</a>
-        <a href="#about">Undergraduate</a>
-        <a href="#about">Universities</a>
-        <a href="#about">Visa Information</a>
-        <a href="#about">About Us</a>
-      </div>
-
-      <a href="#about" class="nav-button">Get Started →</a>
-
+    <nav class="navbar shell" aria-label="Main navigation">
+      <a class="logo" href="#home" aria-label="UniPath home">Uni<span>Path</span><img src="/img/unipath-eagle.png" alt="" width="36" height="44"></a>
+      <div class="nav-links"><a href="#journey">Undergraduate</a><a href="/shortlist-preview.html">Universities</a><a href="#mission">Our mission</a></div>
+      <a class="nav-button" href="/shortlist-preview.html">Start exploring</a>
     </nav>
   </header>
-
-  
-  <main>
-    <section class="hero" id="home">
-
+  <main id="main">
+    <section class="hero shell" id="home" aria-labelledby="hero-title">
       <div class="hero-text">
-        <p class="eyebrow">Botar texto</p>
-
-        <h1>
-          Your future.<br>
-          <span>Without borders.</span>
-        </h1>
-
-        <p class="description">
-         Find the perfect university in the United States and take the first step toward your academic journey!
-        </p>
-
-        <div class="hero-buttons">
-          <a href="#about" class="primary-button">
-            Explore Universities →
-          </a>
-
-          <a href="#about" class="secondary-button">
-            Learn More
-          </a>
-        </div>
-
-        <p class="hero-caption">
-          Made for international students, by international students.
-        </p>
+        <p class="eyebrow"><span class="eyebrow-line"></span>YOUR NEXT CHAPTER</p>
+        <h1 id="hero-title">Your future.<br><span>Without<br class="desktop-break"> borders.</span></h1>
+        <p class="description">Big dreams deserve a clear path. Discover universities in the United States and keep the possibilities that feel right for you.</p>
+        <div class="hero-buttons"><a class="primary-button" href="/shortlist-preview.html">Explore universities</a><a class="secondary-button" href="#journey">Find your path</a></div>
+        <p class="hero-caption">A new country. A new campus. A future that’s yours.</p>
       </div>
-
-      
-      
-<div class="hero-visual">
-  <div class="campus-card">
-    <img
-      src="/img/Campus.webp"
-      alt="Students walking toward a university building"
-      class="campus-image"
-    >
-
-    <div class="campus-caption">
-      <h2>Dream bigger. Go further.</h2>
-      <p>
-        Discover your future campus and take the first step
-        toward studying in the United States.
-      </p>
-    </div>
-  </div>
-</div>
-
-
+      <div class="hero-visual" data-tilt>
+        <div class="visual-backdrop" aria-hidden="true"></div>
+        <figure class="campus-card">
+          <div class="campus-image-wrap"><img class="campus-image" src="/img/Campus.webp" alt="Students walking along a sunlit path toward a university building" width="640" height="400" fetchpriority="high"><span class="image-label">PICTURE YOUR NEXT CHAPTER</span></div>
+          <figcaption><span class="caption-line" aria-hidden="true"></span><div><strong>Somewhere new.<br>Something extraordinary.</strong><p>Your next chapter starts with a possibility.</p></div></figcaption>
+        </figure>
+        <button class="flag-control" type="button" aria-label="Animate the United States flag" aria-pressed="false">
+          <span class="flag-stage" aria-hidden="true"><span class="flag-pole"></span><span class="flag-cloth"><img class="flag-fallback" src="/img/usa-flag.svg" alt=""></span></span>
+          <span class="flag-hint">Hover or tap to catch the breeze</span>
+        </button>
+      </div>
     </section>
-
-    <section class="about-section" id="about">
-      <h2>Everything you need to plan your future.</h2>
-      <p>
-        PONHA TEXTO AQUI123
-      </p>
+    <div class="chapter-strip"><div class="shell"><span>Dream beyond borders.</span><span>Find your direction.</span><span>Make it your own.</span></div></div>
+    <section class="journey shell" id="journey" aria-labelledby="journey-title">
+      <div class="section-heading"><div><p class="eyebrow">ONE STEP CLOSER</p><h2 id="journey-title">A big move.<br>A clearer way forward.</h2></div><p>You don’t have to figure out every step today.<br>Start with the possibilities in front of you.</p></div>
+      <div class="journey-grid">
+        <a class="journey-card" href="/shortlist-preview.html"><span class="card-symbol" aria-hidden="true">✳</span><h3>Discover your possibilities</h3><p>Explore the university-card demo and get a feel for your next campus.</p><span class="card-link">Explore universities</span></a>
+        <a class="journey-card" href="/shortlist-preview.html"><span class="card-symbol bookmark" aria-hidden="true"></span><h3>Keep what speaks to you</h3><p>Try saving your favourites, building a shortlist, and picking up where you left off.</p><span class="card-link">Try the shortlist</span></a>
+        <a class="journey-card" href="#mission"><span class="card-symbol compass" aria-hidden="true">✦</span><h3>Move with purpose</h3><p>Learn why we’re building a clearer starting point for international students.</p><span class="card-link">Meet UniPath</span></a>
+      </div>
+      <p class="demo-caption">University browsing currently opens an interactive demo with fictional universities.</p>
     </section>
+    <section class="mission" id="mission" aria-labelledby="mission-title"><div class="shell mission-inner"><div class="mission-mark" aria-hidden="true"><img src="/img/unipath-eagle.png" alt="" width="190" height="220" loading="lazy"><span>ROOTED IN AMBITION.<br>OPEN TO THE WORLD.</span></div><div class="mission-copy"><p class="eyebrow">OUR MISSION</p><h2 id="mission-title">Your ambition<br>has no borders.<br><span>Neither should<br>your starting point.</span></h2><p>Studying in a new country starts with questions. UniPath is being built to help international students explore their options, keep track of what matters, and take their next step with more clarity.</p><a class="primary-button" href="/shortlist-preview.html">Take your first step</a></div></div></section>
+    <section class="closing shell"><p class="eyebrow">THE NEXT CHAPTER IS YOURS</p><h2>Let’s find your <span>starting point.</span></h2><a class="primary-button" href="/shortlist-preview.html">Build your shortlist</a></section>
   </main>
-
-  <footer>
-    <p>© 2026 UniPath. Built by students, for students.</p>
-  </footer>
-
+  <footer class="footer shell"><a class="logo" href="#home">Uni<span>Path</span></a><p>Built for international students, with possibility in mind.</p><a href="/shortlist-preview.html">Open the demo</a></footer>
 </body>
 </html>
