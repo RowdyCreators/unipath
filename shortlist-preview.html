@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Try UniPath shortlist controls with explicitly simulated responses.">
+  <title>Shortlist workspace · UniPath</title>
+  <link rel="stylesheet" href="/src/shortlist/preview.css">
+  <script type="module" src="/src/shortlist/preview.js"></script>
+</head>
+
+<body>
+  <a class="skip" href="#universities">Skip to universities</a>
+  <header class="topbar"><a class="brand" href="/">Uni<span>Path</span><img class="brand-eagle"
+        src="/img/unipath-eagle.png" alt="" width="40" height="48"
+        style="display:inline-block;object-fit:contain;vertical-align:middle;margin-left:8px"></a><span
+      class="preview-label">INTERACTIVE PREVIEW</span><span class="session">● &nbsp; Demo workspace</span></header>
+  <main>
+    <div class="intro">
+      <div>
+        <p class="eyebrow">YOUR NEXT CHAPTER</p>
+        <h1>Good options.<br><span>Worth keeping.</span></h1>
+        <p class="lede">Keep the universities you want to come back to.<br>Build a shortlist, one possibility at a time.
+        </p>
+      </div>
+      <div class="summary"><span id="saved-count">—</span>
+        <p>universities<br>on your shortlist</p>
+      </div>
+    </div>
+    <div class="demo-note"><span class="note-icon">i</span>
+      <p><strong>FAKE UNIVERSITIES</strong> DEMO ONLY 
+        </p>
+    </div>
+    <section class="test-panel" aria-labelledby="test-title">
+      <div class="test-heading">
+        <div>
+          <h2 id="test-title">Try the experience</h2>
+          <p>Choose a scenario, then save or remove a university.</p>
+        </div><button id="reset" class="quiet">Reset demo</button>
+      </div>
+      <div class="controls"><label>Demo session<select id="session">
+            <option value="student">Returning student</option>
+            <option value="visitor">Signed out</option>
+          </select></label><label>Next request<select id="failure">
+            <option value="none">Successful response</option>
+            <option value="500">Server error · 500</option>
+            <option value="401">Sign-in required · 401</option>
+            <option value="network">Connection failure</option>
+          </select></label><label>Response speed<select id="delay">
+            <option value="650">Normal · 0.65 seconds</option>
+            <option value="2000">Slow · 2 seconds</option>
+            <option value="0">Instant</option>
+          </select></label><button id="reload" class="secondary">Reload shortlist</button></div>
+    </section>
+    <section id="universities" aria-labelledby="list-title" tabindex="-1">
+      <div class="list-heading">
+        <div>
+          <p class="eyebrow">EXPLORE YOUR POSSIBILITIES</p>
+          <h2 id="list-title">Find your next favourite</h2>
+        </div>
+        <div class="view-switch" role="group" aria-label="University view"><button id="all-view" aria-pressed="true">All
+            universities</button><button id="saved-view" aria-pressed="false">My shortlist <span
+              id="tab-count">0</span></button></div>
+      </div>
+      <p id="feedback" role="status" aria-live="polite"></p><button id="retry-load" class="secondary" hidden>Try loading
+        again</button>
+      <div id="cards" class="cards" aria-busy="true"></div>
+      <div id="empty" class="empty" hidden><span>✳</span>
+        <h3>Your shortlist starts here.</h3>
+        <p>Save a university to keep it in view for later.</p><button id="explore" class="secondary">Explore
+          universities</button>
+      </div>
+    </section>
+    <details class="request-panel">
+      <summary>Request inspector <span>Simulated HTTP · method, payload & response</span></summary>
+      <ol id="requests" aria-label="Simulated request history"></ol>
+    </details>
+    <footer><span>UniPath · A clearer path forward.</span><span>Preview only. No real account or university data.</span>
+    </footer>
+  </main>
+</body>
+
+</html>
