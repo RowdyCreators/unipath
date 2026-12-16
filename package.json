@@ -23,7 +23,7 @@
     "dev": "just dev"
   },
   "dependencies": {
-    "vite": "^8.3.4"
+    "vite": "^8.4.4"
   },
   "devDependencies": {
     "just": "^0.1.8",
